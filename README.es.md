@@ -14,7 +14,9 @@ Los centros históricos preservan capas de historia urbana y uso cotidiano.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2384/actions).
 
